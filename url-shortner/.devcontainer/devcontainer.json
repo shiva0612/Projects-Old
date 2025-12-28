@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "services": [
+    {
+      "name": "go",
+      "image": "golang:1.19",
+      "ports": [
+        { "target": 8080, "published": 8080 }
+      ],
+      "extensions": [
+        "golang.Go" // Add the Go extension by Google team
+      ]
+    }
+  ]
+}
